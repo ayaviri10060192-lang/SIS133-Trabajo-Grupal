@@ -1,0 +1,58 @@
+drwxrwxrwx  777  jos123  programacion  obj
+-rwxrw-r--  764  kat3  backend  obj/main.oo
+-rwxrwxr-x  775  jos123  desarrollo  obj/program1.ooo
+drwxr--r--  744  vert4  backend  source
+-rw-rw-r-x  665  morX  programacion  source/loads.c
+-rwxr-xr-x  755  vert4  backend  source/generate.c
+-rwxrwx---  770  lucck5  backend  source/main.c
+drwxr-xrw-  756  luck5  disenio  css
+-r-x-wxr--  534  jos123  disenio  css/style.css
+drwxr-xr-x  755  kat3  frontend  html
+-rwxrw-r--  764  luck5  frontend  html/dashboard.html
+-rw-r-xr-x  655  vert4  frontend  html/login.html
+-rw-rw-rw-  666  kat3  frontend  html/index.html
+dr-xr-xrw-  556  fros1  codificacion  code
+-rwxrw-rw-  766  luck5  programacion  code/process.cpp
+-rwxrw-rw-  766  jos123  programacion  code/bsp.java
+-rwxrw-r-x  765  fros1  programacion  code/clear.py
+drwx-wx-w-  732  morx  disenio  resource
+-rw-r-xr--  654  moxX  disenio  resource/image3.gif
+-r-xrw-rwx  567  kat3  disenio  resource/image2.jpeg
+-rw-r-xr--  654  fros1  programacion  resource/image1.png
+-rwx-w-r--  724  vert4  configu  config.rc
+# file: source/generate.c
+# owner: vert4
+# group: backend
+user::rwx
+group::r-x
+group:config:r-x
+mask::r-x
+other::r-x
+
+# file: html/login.html
+# owner: vert4
+# group: frontend
+user::rw-
+group::r-x
+group:disenio:r-x
+mask::r-x
+other::r-x
+
+# file: resource/image1.png
+# owner: fros1
+# group: programacion
+user::rw-
+group::r-x
+group:configu:r-x
+mask::r-x
+other::r--
+
+# file: config.rc
+# owner: vert4
+# group: configu
+user::rwx
+group::-w-
+group:programacion:-w-
+mask::-w-
+other::r--
+
